@@ -1,0 +1,7 @@
+[project]
+name = "candidate-key-finder"
+version = "0.1.0"
+description = "Database Candidate Key Finder using Method 3"
+readme = "README.md"
+requires-python = ">=3.9" 
+dependencies = []
